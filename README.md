@@ -16,6 +16,6 @@ This account creates manager and worker accounts. Change the password from the a
 ## Employee Login (Jordan Hale)
 
 - Email: jordan.hale@allclad.com
-- Password: Worker#2026
+- Password: Worker#2026!
 
 This is a worker account. The first sign-in asks him to choose his own password before he can use the suite.
